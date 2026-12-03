@@ -1,6 +1,6 @@
 ---
 # defaults file for okteto
-okteto_ver: 3.6.0
+okteto_ver: 3.25.0
 okteto_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -431,3 +431,282 @@ okteto_checksums:
     Linux-arm64: sha256:416cd96d72040bb7ced264f6d3bb3a88df38535626821f12f3147053a7c0bc23
     # https://github.com/okteto/okteto/releases/download/3.6.0/okteto-Linux-x86_64.sha256
     Linux-x86_64: sha256:7e9a8e035410850cf1ab1e1921fdc8ce4465c8430a41e66c1c21312edd0900dd
+  '3.7.0':
+    # https://github.com/okteto/okteto/releases/download/3.7.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:8b82c6088fd2accd37bdc698eea1379fe9a54094e9336938cdaa1d3e91cf7e17
+    # https://github.com/okteto/okteto/releases/download/3.7.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:14642f84536e6f4d395b7f0df5efd5283fa28ee1915be74f004d1dd28c39dab0
+    # https://github.com/okteto/okteto/releases/download/3.7.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:d957836c66d762a7558c50d7de90114a420e11ff8ed7fe648a7dbae8795cde01
+    # https://github.com/okteto/okteto/releases/download/3.7.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:6b8c7d6037702f5fce456f3bd9fd08ef070791e8fbc6419eaa3acda7c36cc34e
+  '3.8.0':
+    # https://github.com/okteto/okteto/releases/download/3.8.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:35ff8af016f0607ab0443a2b94633a598f24d8089a0e0d5c690e00bb3b021643
+    # https://github.com/okteto/okteto/releases/download/3.8.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:e9d674088b8f1e58d23f785ef08b3af2144d0c1b9e4af29546e7089d8fcbd9ec
+    # https://github.com/okteto/okteto/releases/download/3.8.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:9c068886fad900abf409c52bc6b4fb1a2bc98bbac8369178f525294c3ec8fd52
+    # https://github.com/okteto/okteto/releases/download/3.8.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:08c2f5530c4539c0105bf97d56c10ad17aa74a4c09bf17b7c9f99ca06a35634e
+  '3.9.0':
+    # https://github.com/okteto/okteto/releases/download/3.9.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:d7585c8b16e0c2b7ad05283fab946506f5ae4951fde7896cc52931e420b545bb
+    # https://github.com/okteto/okteto/releases/download/3.9.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:8b3dc5edf4a73123bb62ae2facb0da2dcb9c8586beeb95173a3e63601bb07911
+    # https://github.com/okteto/okteto/releases/download/3.9.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:d568ab9de14f25e6ea929ad19828a70a0fc68f9fc80cf07b4ba6cc493b8c9dd4
+    # https://github.com/okteto/okteto/releases/download/3.9.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:3f5ee72d2700c543550fc2b476dfadb4891c12e866cb5c2a1d53eb8b20324899
+  '3.10.0':
+    # https://github.com/okteto/okteto/releases/download/3.10.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:28b15383e65a5999be56bfc86a56853c85a3bca4ee766ac4a8b573292a957a2e
+    # https://github.com/okteto/okteto/releases/download/3.10.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:b4b2e3009886c01057749667c5897107b94088097bec4c3fa4efdc1b5d9b6236
+    # https://github.com/okteto/okteto/releases/download/3.10.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:9f3d3be5de2b5df3636e67258bbdcadbb70396bfb5568372c8606ef63790ae0f
+    # https://github.com/okteto/okteto/releases/download/3.10.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:5b6f42d1710082807c762c78dab3540004c43d32ca0b5fb1e31e98ba40fded09
+  '3.10.1':
+    # https://github.com/okteto/okteto/releases/download/3.10.1/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:cba6913607165403d8e8b34209ac4cdcdb7bf22a8eb114aead3b20d4b383d5a7
+    # https://github.com/okteto/okteto/releases/download/3.10.1/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:3eb2e25c1c20302f379a64a18036216a9f43387ab9bd89133ee29d0e154fc029
+    # https://github.com/okteto/okteto/releases/download/3.10.1/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:6c7f6ce0b55e0c7a49ed6e83c4a6ec96cb76468c8e902e97642a54c07d5d1111
+    # https://github.com/okteto/okteto/releases/download/3.10.1/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:6d8b71c29a0a3cfc1f5312e7857945c5ab17bf33354f9fb3776de33d9c1d62de
+  '3.11.0':
+    # https://github.com/okteto/okteto/releases/download/3.11.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:e098d39e8e51a2e083833472e93b9c3bb6e90380baabf0b16431b88de06b273a
+    # https://github.com/okteto/okteto/releases/download/3.11.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:241d6cd129f99dd73e57855c03f1d6b1fb6640ac45901c7b8ca83a7e47607098
+    # https://github.com/okteto/okteto/releases/download/3.11.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:5020ff7d29f16d061d222f7f4e0a00021f3c93041b75fd763cdaef5c657c92d1
+    # https://github.com/okteto/okteto/releases/download/3.11.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:87df1c1354891206c09bf41152d8752dff3b1f8fbf824e6ba8a9167128aeb9b2
+  '3.12.0':
+    # https://github.com/okteto/okteto/releases/download/3.12.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:1554533c0eb40b4b4f4ef05b0311cc28f15be6ac38894d72e5c105ccb3cf8e46
+    # https://github.com/okteto/okteto/releases/download/3.12.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:33bb60143b4161083d9bc24d77c01e53ab9aa98b49f28bbd1633f784fafddf27
+    # https://github.com/okteto/okteto/releases/download/3.12.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:4ef1fb209343b4e7276491d45d7b2f98476bf5ede916d5cb1f36d72d40bb330d
+    # https://github.com/okteto/okteto/releases/download/3.12.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:4d008a964b3d0c9c001ef4853e891b85b3b8ba07dcaf20bd09d71ce083c887d2
+  '3.12.1':
+    # https://github.com/okteto/okteto/releases/download/3.12.1/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:2544db4ab6e3767103282653048f2434de5488eea29c91dda134a5c2ad306d60
+    # https://github.com/okteto/okteto/releases/download/3.12.1/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:ecd96361101030719aded402f061d9ad1e6ac964751bd841921294a71f238189
+    # https://github.com/okteto/okteto/releases/download/3.12.1/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:9ea615da41d1056e90bb3d56731e7465dbeedb1c1fd013975e72e3a1a998f921
+    # https://github.com/okteto/okteto/releases/download/3.12.1/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:f692263753bee8462e4901873dcdc82793ef394c154fb7b3a45f43840fc7da7d
+  '3.12.2':
+    # https://github.com/okteto/okteto/releases/download/3.12.2/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:20fc9c68dc61d10ea3d9028a2b3ad6c35fad22cf5cdd4afdb57cb1c23ee63d84
+    # https://github.com/okteto/okteto/releases/download/3.12.2/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:85a5ca9cb9dd3a97d6c2beb9ec0e5e0cf417dcaf55365b2bad302fd19c13ff08
+    # https://github.com/okteto/okteto/releases/download/3.12.2/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:c3785597f2cb1a3f7873a79db8e0b16f325d9ba2f63b0cf82015b6ab3f00370e
+    # https://github.com/okteto/okteto/releases/download/3.12.2/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:43bda15830f5dbb333c84f2ed7be99b6a921f44bc114b86124bf20de9f93d5dc
+  '3.12.3':
+    # https://github.com/okteto/okteto/releases/download/3.12.3/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:77b0ea45c49fb289df1a00c46b825a3fb175902e086d1174a928b9fb8e59b89d
+    # https://github.com/okteto/okteto/releases/download/3.12.3/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:d4d59b7ca34279288be04192b7cfb58459fe4ef1bb6afe484d9d3931d70510ef
+    # https://github.com/okteto/okteto/releases/download/3.12.3/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:6573ba4f248df0f990fc0ef2b219f6cb52e27466408e88d3f26139352536cc48
+    # https://github.com/okteto/okteto/releases/download/3.12.3/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:d755940c8e214c07d80e85176b193737c16afc1e962073de4cca2edebb0263e8
+  '3.13.0':
+    # https://github.com/okteto/okteto/releases/download/3.13.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:6b0bfab4ca1bc7288359a289156cc385ffe0be31f3332dc6500a922d3e3acfca
+    # https://github.com/okteto/okteto/releases/download/3.13.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:48de5e4427db2c8af53d16c178bf63037a949934cba2e3113a1c96abea9d2967
+    # https://github.com/okteto/okteto/releases/download/3.13.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:fda98174abbcb86efc9ffc6d9fd1e1b30d99f9159aa4f219f9e1c04dd5568c2b
+    # https://github.com/okteto/okteto/releases/download/3.13.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:36e5a2ed9591f7d880e6fcc32661d59faa8966835dbd255845a465963d30bbc2
+  '3.13.1':
+    # https://github.com/okteto/okteto/releases/download/3.13.1/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:f6d825836e2f0c28b434e4670c26efc7b39e98faf8e165474c89872419ec5d0d
+    # https://github.com/okteto/okteto/releases/download/3.13.1/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:8422b3cb1888b836bb1d33516f57de15f8829ee4c1acb5684afe359373c6ae85
+    # https://github.com/okteto/okteto/releases/download/3.13.1/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:bf0444c97399382efffb9ffec22a988c8e8a331ddee7ee9f45f1f0ffd0fa0c84
+    # https://github.com/okteto/okteto/releases/download/3.13.1/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:0008a929d8e2f310d1062bd508c344a24efb896c17832b1f201400f8fc5b9430
+  '3.13.2':
+    # https://github.com/okteto/okteto/releases/download/3.13.2/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:29c4a7aa790a58d2b3f4c45e8dfa6f98f7f2a9bca6686685c5ce223d368f24b0
+    # https://github.com/okteto/okteto/releases/download/3.13.2/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:f40c81d73a2c44a401c0552a4f7319b348fae526c46a99c2e5f515681ef0935b
+    # https://github.com/okteto/okteto/releases/download/3.13.2/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:6a3605074773d1c51713a7a166b5f172611839e281850baca41da8a421ff47c3
+    # https://github.com/okteto/okteto/releases/download/3.13.2/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:2330f0472aaff2d83908b0b5866254353aa78590479eca52f4af683c1f6f7d38
+  '3.13.3':
+    # https://github.com/okteto/okteto/releases/download/3.13.3/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:cca4620c4f54804d3de9a23a83080caccf19a68298e02ede7a7b6d6f2f518b63
+    # https://github.com/okteto/okteto/releases/download/3.13.3/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:4e10ff71f41628094e92166a68251d54e01617d45c5a442f5aafda7241e77c4e
+    # https://github.com/okteto/okteto/releases/download/3.13.3/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:5aa4bd9f33ed5ecb69dfc8626ee4a02b8578d7565d68a0f3acb7d6ed5a3d1d67
+    # https://github.com/okteto/okteto/releases/download/3.13.3/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:93c1657eb9c69a05873a3365db6081ed0409644d3817a1ab31ceba036cc3d67c
+  '3.13.4':
+    # https://github.com/okteto/okteto/releases/download/3.13.4/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:5c90c3447e8a6c31aef13f7cf8c6c05667bad1ee78c314fff0b950c3b6fb20e3
+    # https://github.com/okteto/okteto/releases/download/3.13.4/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:3cdc6764b8faaef82a01f5678e68a3648a0b6a21e0d7dcc2e11c896e6defd2d3
+    # https://github.com/okteto/okteto/releases/download/3.13.4/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:46d466a5726de9fa057cdbb4eff623ab7129bad562dc2fae743a58b46e4bd577
+    # https://github.com/okteto/okteto/releases/download/3.13.4/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:a74e46bb461807c12f6980491cc0b0b321d40db88ba33687f346af3f42f05b76
+  '3.14.0':
+    # https://github.com/okteto/okteto/releases/download/3.14.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:b5efc47c314978b1facf2f84e7686b7075f02d05b9016c578f31f9495721e064
+    # https://github.com/okteto/okteto/releases/download/3.14.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:eeab7793563b685505867de424a411b02a10e20a1e8a73a813f50c3f9be778e1
+    # https://github.com/okteto/okteto/releases/download/3.14.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:3b4211f514077e6501ad0f8602b689cd0e886648349952ea8f75a680023163af
+    # https://github.com/okteto/okteto/releases/download/3.14.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:c9f0ffd387df4854271c96c6ca65a02ee9ef396cb3534be645ca57f4593a4e4e
+  '3.15.0':
+    # https://github.com/okteto/okteto/releases/download/3.15.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:250065901ea99da3b78967f78a95c64663d0948405ec0df3f0c63c369594f792
+    # https://github.com/okteto/okteto/releases/download/3.15.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:6b64962dd4088caf99927d232019111a197a48ed821a95cf65dc6ceb7fc1b15a
+    # https://github.com/okteto/okteto/releases/download/3.15.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:add37e4956e81f4856791834e88cf0ff48c15fc81cc6cad73e96b52c2f76e249
+    # https://github.com/okteto/okteto/releases/download/3.15.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:d7790f50f008208d42312e7cb325d0cefc8d31e5e3028a1b4561605a886c8fc7
+  '3.16.0':
+    # https://github.com/okteto/okteto/releases/download/3.16.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:52548d349091b829d11e2337eb23b23e2f85f604a23e7193d472bc9ebbf590e0
+    # https://github.com/okteto/okteto/releases/download/3.16.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:9a1859a2940e3ae42caf542198a2e9829b1f7a3631beb903aa15c8b95fa22915
+    # https://github.com/okteto/okteto/releases/download/3.16.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:3c36e2a8ca5528568e87eee463c17c113a25082666c5845ff1a1180d1caa00ff
+    # https://github.com/okteto/okteto/releases/download/3.16.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:bc391f0e2f36ea064899c362b972cee4c67b4afe4d6ef15aa0752f129538142f
+  '3.17.0':
+    # https://github.com/okteto/okteto/releases/download/3.17.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:333b2153de079446e7c4bdab16e2974ef766662b07e7a3c8f3ead419be266af6
+    # https://github.com/okteto/okteto/releases/download/3.17.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:be9c2b365f619b8c76d4473951f64b9c0da118bf2433518016f3d9c9e54da80d
+    # https://github.com/okteto/okteto/releases/download/3.17.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:4ddfa3e36df63ee77231cc34301bffbf6bc16a62acc79c3638cb72bcea4b5185
+    # https://github.com/okteto/okteto/releases/download/3.17.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:d233bf6d56da7ccb96c19cabf098d2a4fa15085e3810fefdebf2dbde157d686d
+  '3.17.1':
+    # https://github.com/okteto/okteto/releases/download/3.17.1/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:b951f0ff1d303774ab189ed1c6e4b7681ba5590c9087859691adb7add9d6a601
+    # https://github.com/okteto/okteto/releases/download/3.17.1/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:18acf9187e9f675c28c0043bfcff282e5576803b5e5ce9d5e8bde29360f97c81
+    # https://github.com/okteto/okteto/releases/download/3.17.1/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:b55fa93132f2811f3542830c00280183e49d57b820ca2167e6913513e75185eb
+    # https://github.com/okteto/okteto/releases/download/3.17.1/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:f74b3f448a5b0f9d865e121a4de6ed1d97b46a2179590a8594c1d17ae4dd5b34
+  '3.17.2':
+    # https://github.com/okteto/okteto/releases/download/3.17.2/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:c9b069015fa0ad6aae54d19d6f4d7c960245d86056fd30833e1242f4125dadb4
+    # https://github.com/okteto/okteto/releases/download/3.17.2/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:de4309fb9b58cf034891915c1115d6e5b813c0cb46ce89e71a2abfd940112c7c
+    # https://github.com/okteto/okteto/releases/download/3.17.2/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:e5a9fa38071e0f3f61b92ed08cd888ce528577c2dd431330e1e4eed9cbf3d37a
+    # https://github.com/okteto/okteto/releases/download/3.17.2/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:25231cf8c5443e5478a16af6b44ba8b2ebc9a34a3aa42e0c6b10a415872beede
+  '3.18.0':
+    # https://github.com/okteto/okteto/releases/download/3.18.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:30df531035295bc327eb04cc9cad6ec81df747274e2c384ed4ee03156ef9b489
+    # https://github.com/okteto/okteto/releases/download/3.18.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:807d2ec90b49b5d6e493d8712185dca4091fa1ad2af5d338230b95919b5d6152
+    # https://github.com/okteto/okteto/releases/download/3.18.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:c0730f447920be5f61e3bc1537f3141f2ccfe7eade3e8c7874cfaa564af002b0
+    # https://github.com/okteto/okteto/releases/download/3.18.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:be4986f09b579075921e8980b42a2e34d6d2636929e48fc1a7d12e1de0248ed4
+  '3.19.0':
+    # https://github.com/okteto/okteto/releases/download/3.19.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:54d518b41d6e337d89db82a6f004662147b88a20445574e088010ffc733c8af6
+    # https://github.com/okteto/okteto/releases/download/3.19.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:84ad59408742f27aede773e122a5b5f5b6554f56f35eddb5ede4095a0fd45cfc
+    # https://github.com/okteto/okteto/releases/download/3.19.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:5fe095cbd31f9efecb3b500520e261f92bfe6d3b744fbb74889d46fa181ae9df
+    # https://github.com/okteto/okteto/releases/download/3.19.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:8616b5a48f0cfcc2661ee9432314749c6fd02eebc857f216539dcecab139adee
+  '3.20.0':
+    # https://github.com/okteto/okteto/releases/download/3.20.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:dcf6a7d9722b3c3e1478fdbcff9d5ddfa3cfbbc76746a99c6b1a8785958569ce
+    # https://github.com/okteto/okteto/releases/download/3.20.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:c44168044b8ebf146b6a6818af2f2c411e2735bb3f72dab2bc419b91702283fa
+    # https://github.com/okteto/okteto/releases/download/3.20.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:4b15286fa2b760257b05a4531acd905a5e85d546f0aa1943fb7bc028da2370f4
+    # https://github.com/okteto/okteto/releases/download/3.20.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:74564713aef8fd14f7fb89ae2851f7f9cd262ea585e2e128181161c132dfd80f
+  '3.21.0':
+    # https://github.com/okteto/okteto/releases/download/3.21.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:d6a1748009bce5c6f0d05c51fccded86fa63acf1a1295304ded44d6ff5711d57
+    # https://github.com/okteto/okteto/releases/download/3.21.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:d91f7fcc8977af345fe5130159152b0579cc5d8fdc84f4714a5a2f84b3d0b820
+    # https://github.com/okteto/okteto/releases/download/3.21.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:42bf791e5c93c67a9134d096b7894b1ee37cf186e9a45e9faf123c8d42b4613b
+    # https://github.com/okteto/okteto/releases/download/3.21.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:f1fc644e2c2d2285a557577eafc6d4494410dce17b36bac6c3c269fc04c573ef
+  '3.22.0':
+    # https://github.com/okteto/okteto/releases/download/3.22.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:319eafc0dfe5c4e0252bf536c45b57e91d9e11abea2c5bb10fa126a1e9df21cb
+    # https://github.com/okteto/okteto/releases/download/3.22.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:240c52d7c6ccb088e38fb743ce522d975dea2bb78ce0e3d82540c0275f111750
+    # https://github.com/okteto/okteto/releases/download/3.22.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:5b14facc395dea89da749ea743a27327a992ea85926d7d641d8f69f6b4231922
+    # https://github.com/okteto/okteto/releases/download/3.22.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:11e4ef14a321a2f7b7df7fc602990668f9a7a5baf849a825a268ec48da61114c
+  '3.23.0':
+    # https://github.com/okteto/okteto/releases/download/3.23.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:e914cb940c001c0778c0cac0608449470ecd979d92ff4caa2b178b9736e4e045
+    # https://github.com/okteto/okteto/releases/download/3.23.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:5b4b165d5f9e216505649f7970872469470e2a7572714a42d0534b50d63d97d4
+    # https://github.com/okteto/okteto/releases/download/3.23.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:272cd225cef2ff1241056ccf7dc2bd35c93cb22482a35b8369cb326429deed03
+    # https://github.com/okteto/okteto/releases/download/3.23.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:192106125449018f769935706a6cb9f1cdd370ffdea0d6a98758a9e68ae290e5
+  '3.23.1':
+    # https://github.com/okteto/okteto/releases/download/3.23.1/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:008e084d64836ba570d9c2b11cdba80867fff0b24879e270bd563e4bd17ee324
+    # https://github.com/okteto/okteto/releases/download/3.23.1/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:370cf01686a04cb5335f9e0656f7beb48ffd35e1f93dcca51bd0611a34308df9
+    # https://github.com/okteto/okteto/releases/download/3.23.1/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:04924abe12067bfb029afbcf9811a2afad3f3679ae42d6c24d71905c4107777e
+    # https://github.com/okteto/okteto/releases/download/3.23.1/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:b11800775b203039a8e454a131bd35b2c3fb7b326ea83bde54439a1414a3d071
+  '3.24.0':
+    # https://github.com/okteto/okteto/releases/download/3.24.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:e6c245dbb958e9a502574f62b192bb910890f2c3f6246dfea8cac022e73af423
+    # https://github.com/okteto/okteto/releases/download/3.24.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:a65c2eeab31885811db438657f777ffc4d9983756bee6c5b9f5357ba0a2a25f4
+    # https://github.com/okteto/okteto/releases/download/3.24.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:69131cd3b0f39dd02b4e654d71ebbe05978b7f9f385529dc68d325c236ab786e
+    # https://github.com/okteto/okteto/releases/download/3.24.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:ade3e7ce85ba148b2df6f91cceddd0fdb500377e0c197e154f7b0e7d5455f9d1
+  '3.24.1':
+    # https://github.com/okteto/okteto/releases/download/3.24.1/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:cec23c3458851e129b092faf343e87929ba9b641e4179b74bc4f25a637f01f0a
+    # https://github.com/okteto/okteto/releases/download/3.24.1/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:14b9a0079e1004ddeeb541b8922e27321a7d0a56250d340b639501c442816762
+    # https://github.com/okteto/okteto/releases/download/3.24.1/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:abba0d24bb994bd2b265da5f9c348c16f0b962fa061077a058314fac5e56b5e5
+    # https://github.com/okteto/okteto/releases/download/3.24.1/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:6caece80d296b3b626796d928d8b8303f387a88b955dc43e1c779dc2aee3f908
+  '3.25.0':
+    # https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:c5dc96fbaa3e4dbe4ff3ad0729a040bc08f1513f07fd8bc8b3682940ca8d1f1b
+    # https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:236fb6f83062412fbb2af9b80e6c8ff64b8ee33dc83d0989124c799a79c08b4e
+    # https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:c95daafc023bbfc755104c0129f63d5a84181225b6c9e216fb130d18c6d027b6
+    # https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:574ccb24b80f880f867ccca62a6c07901fd53f38ce8e62a889630f7d770b05dd
