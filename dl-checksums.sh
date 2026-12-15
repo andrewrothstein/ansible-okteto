@@ -27,6 +27,6 @@ dl_ver() {
     dl "$ver" Linux x86_64
 }
 
-for v in "${@:-3.25.0}"; do
+for v in "${@:-3.26.0}"; do
     dl_ver "$v"
 done
