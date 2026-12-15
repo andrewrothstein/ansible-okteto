@@ -1,6 +1,6 @@
 ---
 # defaults file for okteto
-okteto_ver: 3.25.0
+okteto_ver: 3.26.0
 okteto_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -710,3 +710,12 @@ okteto_checksums:
     Linux-arm64: sha256:c95daafc023bbfc755104c0129f63d5a84181225b6c9e216fb130d18c6d027b6
     # https://github.com/okteto/okteto/releases/download/3.25.0/okteto-Linux-x86_64.sha256
     Linux-x86_64: sha256:574ccb24b80f880f867ccca62a6c07901fd53f38ce8e62a889630f7d770b05dd
+  '3.26.0':
+    # https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-arm64.sha256
+    Darwin-arm64: sha256:1d5dc95668792afc4a781541f639d1456528c106c77ceb566c2bd61e0c0cd838
+    # https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Darwin-x86_64.sha256
+    Darwin-x86_64: sha256:df7fcd306cfb95920514b305dea61e59e9408827efdfdb229484abf1ba5f8c18
+    # https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-arm64.sha256
+    Linux-arm64: sha256:417e688a7a8b4acf7d1138c89161c38ffe9fd94f96e5d5bb8d1e7cfdddaf7a43
+    # https://github.com/okteto/okteto/releases/download/3.26.0/okteto-Linux-x86_64.sha256
+    Linux-x86_64: sha256:bb39c47ec3fe74ddf9a951334cca69976fe58d35cdb611cfb1870a7d0eb10f94
